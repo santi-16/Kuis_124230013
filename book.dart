@@ -1,4 +1,22 @@
-import 'data_book.dart';
+class Book {
+  String title;
+  String author;
+  String description;
+  String price;
+  String imageAsset;
+  List<String> imageUrls;
+  String officialUrl;
+
+  Book({
+    required this.title,
+    required this.author,
+    required this.description,
+    required this.price,
+    required this.imageAsset,
+    required this.imageUrls,
+    required this.officialUrl,
+  });
+}
 
 var bookList = [
   Book(
@@ -41,27 +59,29 @@ var bookList = [
       'https://miro.medium.com/v2/resize:fit:720/format:webp/1*G6d0X5lKf0DE6Yq9fdrDug.jpeg',
       'https://images-na.ssl-images-amazon.com/images/I/41-sN-mzwKL._SX374_BO1,204,203,200_.jpg',
     ],
-    officialUrl: 'https://www.oreilly.com/library/view/clean-code/9780136083238/',
+    officialUrl:
+        'https://www.oreilly.com/library/view/clean-code/9780136083238/',
   ),
   Book(
     title: 'The Pragmatic Programmer',
     author: 'Andrew Hunt & David Thomas',
     description:
-      'Buku panduan pengembangan software yang berfokus pada praktik pragmatis dalam coding dan desain.',
+        'Buku panduan pengembangan software yang berfokus pada praktik pragmatis dalam coding dan desain.',
     price: 'Rp 250.000',
     imageAsset: 'images/pragmatic_programmer.jpg',
     imageUrls: [
       'https://images-na.ssl-images-amazon.com/images/I/518FqJvR9aL._SX376_BO1,204,203,200_.jpg',
-      'https://pragprog.com/titles/tpp20/pragmatic-programmer-20th-anniversary-edition/cover/',  // mungkin lepas, tapi bisa dicoba
+      'https://pragprog.com/titles/tpp20/pragmatic-programmer-20th-anniversary-edition/cover/',
       'https://images.bloomsbury.com/rep/s/v1/cover/9780135957059',
     ],
-    officialUrl: 'https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/',
+    officialUrl:
+        'https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/',
   ),
   Book(
     title: 'Refactoring',
     author: 'Martin Fowler',
     description:
-      'Menggambarkan teknik-teknik untuk memperbaiki struktur internal kode tanpa merubah perilaku eksternal.',
+        'Menggambarkan teknik-teknik untuk memperbaiki struktur internal kode tanpa merubah perilaku eksternal.',
     price: 'Rp 280.000',
     imageAsset: 'images/refactoring.jpg',
     imageUrls: [
@@ -75,7 +95,7 @@ var bookList = [
     title: 'Design Patterns',
     author: 'Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides',
     description:
-      'Kumpulan pola desain dalam software engineering yang digunakan secara luas.',
+        'Kumpulan pola desain dalam software engineering yang digunakan secara luas.',
     price: 'Rp 320.000',
     imageAsset: 'images/design_patterns.jpg',
     imageUrls: [
@@ -89,14 +109,15 @@ var bookList = [
     title: 'Clean Architecture',
     author: 'Robert C. Martin',
     description:
-      'Buku tentang arsitektur perangkat lunak yang dapat dipelihara dalam jangka panjang.',
+        'Buku tentang arsitektur perangkat lunak yang dapat dipelihara dalam jangka panjang.',
     price: 'Rp 310.000',
     imageAsset: 'images/clean_architecture.jpg',
     imageUrls: [
-      'https://images-na.ssl-images-amazon.com/images/I/41-sN-mzwKL.SX377_BO1,204,203,200.jpg',
+      'https://images-na.ssl-images-amazon.com/images/I/41-sN-mzwKL._SX377_BO1,204,203,200_.jpg',
       'https://www.oreilly.com/library/cover/9780134494166/300w/',
       'https://cdn.statically.io/img/miro.medium.com/v2/resize:fit:1400/format:webp/1*XJqz5SHAyDUrhmKByidRfA.jpeg',
     ],
-    officialUrl: 'https://www.oreilly.com/library/view/clean-architecture/9780134494166/',
+    officialUrl:
+        'https://www.oreilly.com/library/view/clean-architecture/9780134494166/',
   ),
 ];
